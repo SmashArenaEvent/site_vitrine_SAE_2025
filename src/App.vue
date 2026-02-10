@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { RouterLink, RouterView } from 'vue-router/auto'
+import { RouterView } from 'vue-router/auto'
 import Header from '@/components/Header.vue'
-import Footer from './components/Footer.vue'
-import CookiesChoice from './components/CookiesChoice.vue';
+import Footer from '@/components/Footer.vue'
+import CookiesChoice from '@/components/CookiesChoice.vue'
 </script>
 <template>
   <Header />
@@ -15,6 +15,6 @@ import CookiesChoice from './components/CookiesChoice.vue';
       </Suspense>
     </RouterView>
   </main>
-  <CookiesChoice/>
+  <CookiesChoice />
   <Footer />
 </template>
